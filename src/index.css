@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #141e30,
+    #243b55
+  );
+
+  color: white;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  min-height: 100vh;
+}
+
+.app {
+  width: 400px;
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+  margin-right: 10px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e1e1e;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.task button {
+  margin-left: 5px;
+}
+
+.filters button {
+  min-width: 100px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+input,
+button {
+  border-radius: 8px;
+  border: none;
+}
+
+.app {
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.task {
+  transition: 0.2s;
+}
